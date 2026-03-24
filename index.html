@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chrono - Stopwatch Application</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&family=Outfit:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="stopwatch-card">
+            <h1>Chrono</h1>
+            <div class="circle-container">
+                <svg class="progress-ring" width="250" height="250">
+                    <circle class="progress-ring__bg" stroke="rgba(255,255,255,0.1)" stroke-width="8" fill="transparent" r="115" cx="125" cy="125"/>
+                    <circle class="progress-ring__circle" stroke="#818cf8" stroke-width="8" fill="transparent" r="115" cx="125" cy="125"/>
+                </svg>
+                <div class="display" id="display">00:00:00.00</div>
+            </div>
+            <div class="controls">
+                <button id="startStopBtn" class="btn primary">Start</button>
+                <button id="lapBtn" class="btn secondary" disabled>Lap</button>
+                <button id="resetBtn" class="btn danger">Reset</button>
+            </div>
+            <div class="laps-container">
+                <ul id="lapsList"></ul>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
